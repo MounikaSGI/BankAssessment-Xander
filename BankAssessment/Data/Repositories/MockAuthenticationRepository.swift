@@ -1,6 +1,6 @@
 import Foundation
 
-nonisolated struct MockAuthenticationRepository: AuthenticationRepository {
+struct MockAuthenticationRepository: AuthenticationRepository {
     static let validUsername = "testuser"
     static let validPassword = "Password123"
 

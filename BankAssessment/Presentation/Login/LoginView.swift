@@ -1,11 +1,11 @@
 import SwiftUI
 
 struct LoginView: View {
-    @State private var viewModel: LoginViewModel
+    @StateObject private var viewModel: LoginViewModel
     let onLoginSuccess: () -> Void
 
     init(viewModel: LoginViewModel, onLoginSuccess: @escaping () -> Void) {
-        _viewModel = State(initialValue: viewModel)
+        _viewModel = StateObject(wrappedValue: viewModel)
         self.onLoginSuccess = onLoginSuccess
     }
 

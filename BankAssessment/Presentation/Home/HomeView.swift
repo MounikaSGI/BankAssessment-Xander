@@ -1,7 +1,7 @@
 import SwiftUI
 
 struct HomeView: View {
-    @Bindable var viewModel: HomeViewModel
+    @ObservedObject var viewModel: HomeViewModel
 
     var body: some View {
         NavigationStack {

@@ -1,6 +1,6 @@
 import Foundation
 
-nonisolated struct URLSessionAPIClient: APIClient {
+struct URLSessionAPIClient: APIClient {
     private let session: URLSession
     private let decoder: JSONDecoder
 

@@ -1,7 +1,7 @@
 import SwiftUI
 
 struct AppRootView: View {
-    @Bindable var session: AppSessionController
+    @ObservedObject var session: AppSessionController
 
     var body: some View {
         Group {

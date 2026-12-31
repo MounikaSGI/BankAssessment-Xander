@@ -1,7 +1,7 @@
 import SwiftUI
 
 struct MainTabView: View {
-    @Bindable var homeViewModel: HomeViewModel
+    @ObservedObject var homeViewModel: HomeViewModel
     let onLogout: () -> Void
 
     var body: some View {

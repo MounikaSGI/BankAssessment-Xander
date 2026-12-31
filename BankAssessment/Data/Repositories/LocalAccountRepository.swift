@@ -1,6 +1,6 @@
 import Foundation
 
-nonisolated struct LocalAccountRepository: AccountRepository {
+struct LocalAccountRepository: AccountRepository {
     func fetchAccounts() async throws -> [Account] {
         [
             Account(

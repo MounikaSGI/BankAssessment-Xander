@@ -1,12 +1,12 @@
 import Foundation
 
-enum AccountType: String, Equatable, Sendable {
+enum AccountType: String, Equatable {
     case current = "Current Account"
     case savings = "Savings Account"
     case creditCard = "Credit Card"
 }
 
-struct Account: Equatable, Identifiable, Sendable {
+struct Account: Equatable, Identifiable {
     let id: String
     let type: AccountType
     let maskedNumber: String

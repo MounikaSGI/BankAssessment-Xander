@@ -1,6 +1,6 @@
 import Foundation
 
-protocol RestoreSessionUseCase: Sendable {
+protocol RestoreSessionUseCase {
     func execute() -> String?
 }
 

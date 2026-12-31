@@ -1,8 +1,8 @@
+import Combine
 import Foundation
-import Observation
 
-@Observable
-final class HomeViewModel {
+@MainActor
+final class HomeViewModel: ObservableObject {
     enum State: Equatable {
         case idle
         case loading
@@ -10,7 +10,7 @@ final class HomeViewModel {
         case failed(String)
     }
 
-    private(set) var state: State = .idle
+    @Published private(set) var state: State = .idle
     private let getAccountSummaryUseCase: GetAccountSummaryUseCase
     private var hasLoadedSuccessfully = false
 

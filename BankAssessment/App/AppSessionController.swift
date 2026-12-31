@@ -1,17 +1,17 @@
+import Combine
 import Foundation
-import Observation
 
-@Observable
-final class AppSessionController {
+@MainActor
+final class AppSessionController: ObservableObject {
     enum Phase: Equatable {
         case launching
         case loggedOut
         case loggedIn
     }
 
-    private(set) var phase: Phase = .launching
+    @Published private(set) var phase: Phase = .launching
     let container: AppContainer
-    private(set) var homeViewModel: HomeViewModel
+    @Published private(set) var homeViewModel: HomeViewModel
 
     init(container: AppContainer) {
         self.container = container

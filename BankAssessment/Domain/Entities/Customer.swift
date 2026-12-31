@@ -1,6 +1,6 @@
 import Foundation
 
-struct Customer: Equatable, Identifiable, Sendable {
+struct Customer: Equatable, Identifiable {
     let id: Int
     let name: String
     let username: String

@@ -1,6 +1,6 @@
 import Foundation
 
-protocol SessionRepository: Sendable {
+protocol SessionRepository {
     var currentUsername: String? { get }
     func save(username: String)
     func clear()

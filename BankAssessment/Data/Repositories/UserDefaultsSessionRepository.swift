@@ -1,6 +1,6 @@
 import Foundation
 
-nonisolated final class UserDefaultsSessionRepository: SessionRepository, @unchecked Sendable {
+final class UserDefaultsSessionRepository: SessionRepository {
     private let defaults: UserDefaults
     private let key = "harbor.session.username"
 

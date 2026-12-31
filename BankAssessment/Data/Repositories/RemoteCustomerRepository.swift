@@ -1,6 +1,6 @@
 import Foundation
 
-nonisolated struct RemoteCustomerRepository: CustomerRepository {
+struct RemoteCustomerRepository: CustomerRepository {
     static let usersURL = URL(string: "https://jsonplaceholder.typicode.com/users")!
 
     private let apiClient: APIClient

@@ -1,6 +1,6 @@
 import Foundation
 
-nonisolated enum CustomerMapper {
+enum CustomerMapper {
     static func map(_ dto: UserDTO) -> Customer {
         Customer(
             id: dto.id,

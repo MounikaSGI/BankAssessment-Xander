@@ -1,5 +1,5 @@
 import Foundation
 
-protocol CustomerRepository: Sendable {
+protocol CustomerRepository {
     func fetchSignedInCustomer() async throws -> Customer
 }

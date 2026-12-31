@@ -1,6 +1,6 @@
 import Foundation
 
-protocol GetAccountSummaryUseCase: Sendable {
+protocol GetAccountSummaryUseCase {
     func execute() async throws -> AccountSummary
 }
 

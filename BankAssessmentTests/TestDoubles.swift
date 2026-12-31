@@ -1,7 +1,7 @@
 import Foundation
 @testable import Practice
 
-final class InMemorySessionRepository: SessionRepository, @unchecked Sendable {
+final class InMemorySessionRepository: SessionRepository {
     private(set) var currentUsername: String?
 
     func save(username: String) {
@@ -29,7 +29,7 @@ struct FakeAccountRepository: AccountRepository {
     }
 }
 
-final class FakeGetAccountSummaryUseCase: GetAccountSummaryUseCase, @unchecked Sendable {
+final class FakeGetAccountSummaryUseCase: GetAccountSummaryUseCase {
     private let result: Result<AccountSummary, Error>
     private(set) var callCount = 0
 

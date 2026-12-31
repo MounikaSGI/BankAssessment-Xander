@@ -1,6 +1,6 @@
 import Foundation
 
-protocol LoginUseCase: Sendable {
+protocol LoginUseCase {
     func execute(username: String, password: String) throws
 }
 

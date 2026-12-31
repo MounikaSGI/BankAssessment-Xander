@@ -1,12 +1,12 @@
+import Combine
 import Foundation
-import Observation
 
-@Observable
-final class LoginViewModel {
-    var username = ""
-    var password = ""
-    private(set) var errorMessage: String?
-    private(set) var isSubmitting = false
+@MainActor
+final class LoginViewModel: ObservableObject {
+    @Published var username = ""
+    @Published var password = ""
+    @Published private(set) var errorMessage: String?
+    @Published private(set) var isSubmitting = false
 
     private let loginUseCase: LoginUseCase
 

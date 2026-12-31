@@ -19,7 +19,7 @@ The app follows **Clean Architecture** with **MVVM**:
 | --- | --- |
 | Domain | Entities, repository protocols, and use cases (`LoginUseCase`, `GetAccountSummaryUseCase`, session restore/logout) |
 | Data | `URLSession` API client, DTO mapping, mock authentication, local account data, `UserDefaults` session store |
-| Presentation | SwiftUI views and `@Observable` view models |
+| Presentation | SwiftUI views and `ObservableObject` view models |
 | App | Composition root (`AppContainer`) and session-driven root navigation |
 
 Dependencies point inward: Presentation and Data depend on Domain protocols. `AppContainer` is the only place that constructs live implementations, using initializer injection.
@@ -28,7 +28,7 @@ Dependencies point inward: Presentation and Data depend on Domain protocols. `Ap
 
 - **SwiftUI** for declarative screens, `TabView`, and `NavigationStack`
 - **async/await** and `URLSession` instead of a third-party networking library
-- **`@Observable`** view models for lightweight state
+- **`ObservableObject`** view models with `@Published` state
 - **Swift Testing** for unit tests with fakes, so tests do not hit the live network
 - No extra packages; the project builds with Xcode and the system SDK
 

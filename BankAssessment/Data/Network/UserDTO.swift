@@ -1,6 +1,6 @@
 import Foundation
 
-nonisolated struct UserDTO: Decodable, Sendable {
+struct UserDTO: Decodable {
     let id: Int
     let name: String
     let username: String

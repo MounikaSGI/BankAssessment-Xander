@@ -1,5 +1,5 @@
 import Foundation
 
-protocol AccountRepository: Sendable {
+protocol AccountRepository {
     func fetchAccounts() async throws -> [Account]
 }

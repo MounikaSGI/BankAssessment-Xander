@@ -1,5 +1,5 @@
 import Foundation
 
-protocol AuthenticationRepository: Sendable {
+protocol AuthenticationRepository {
     func authenticate(username: String, password: String) throws
 }

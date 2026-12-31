@@ -1,6 +1,6 @@
 import Foundation
 
-protocol LogoutUseCase: Sendable {
+protocol LogoutUseCase {
     func execute()
 }
 
